@@ -1,3 +1,23 @@
+
+---
+
+## 🚀 نصب و اجرا
+
+```bash
+# کلون کردن پروژه
+git clone https://github.com/porianaghdali/cryptoList-test.git
+cd cryptoList-test
+
+# نصب وابستگی‌ها
+npm install
+# یا با Yarn
+yarn install
+
+# اجرای پروژه در محیط توسعه
+npm run dev
+# یا
+yarn dev
+
 # Crypto List
 
 صفحه وب برای نمایش لیست رمزارزها با قابلیت بارگذاری اولیه، Pagination، و Skeleton Loading.
